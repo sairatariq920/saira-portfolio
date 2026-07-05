@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saira Tariq — Graphic Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;1,9..144,450&family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">Saira <span style="color: var(--sienna);">Tariq</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Get In Touch</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <h1>Saira <span style="color: var(--sienna);">Tariq</span></h1>
+      <div class="hero-role">Turning ideas into visual identities</div>
+      <p class="lede">I design visuals that inspire, engage, and elevate brands. With a focus on creativity, attention to detail, and modern design trends, I turn ideas into impactful visual experiences.</p>
+      <div class="hero-actions">
+        <a href="#work" class="btn-primary">View My Work →</a>
+        <a href="#contact" class="btn-outline">Let's Talk</a>
+      </div>
+    </div>
+    <div class="hero-portrait">
+      <div class="portrait-frame">
+        <!-- To swap your photo: replace saira.jpg with your own file in this folder -->
+        <img src="saira.jpg" alt="Portrait of Saira Tariq">
+      </div>
+      <div class="portrait-tag">
+        <strong>Freelance Designer</strong>
+        2024 — Present
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <h2 style="color:var(--sienna); font-weight:700;">About</h2>
+        <h3 style="margin-top:14px;">Design with intention, built on detail.</h3>
+        <p>I design visuals that inspire, engage, and elevate brands. With a focus on creativity, attention to detail, and modern design trends, I turn ideas into impactful visual experiences from a single logo mark to a full brand rollout.</p>
+        <blockquote>Every project starts as a blank canvas and ends as a brand someone recognizes on sight.</blockquote>
+      </div>
+      <div class="reveal">
+        <!-- Filled in automatically from the "skills" list in script.js -->
+        <div class="swatch-grid" id="swatchGrid"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work" style="background:var(--sand);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>A few favorites</h2>
+    </div>
+    <!-- Filled in automatically from the "projects" list in script.js -->
+    <div class="work-grid" id="workGrid"></div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>Where I've worked</h2>
+    </div>
+    <div class="timeline reveal">
+      <div class="tl-item">
+        <div class="tl-date">2024 — Present</div>
+        <h3>Freelance Graphic Designer</h3>
+        <div class="tl-role">Independent · Remote</div>
+        <ul>
+          <li>Designed branding materials for businesses and startups.</li>
+          <li>Created engaging social media posts, restaurant promotions, and marketing campaigns.</li>
+          <li>Developed logos, posters, menus, and promotional graphics tailored to clients' needs.</li>
+          <li>Collaborated with clients to deliver high-quality designs within deadlines.</li>
+        </ul>
+      </div>
+      <!-- To add another job, copy the <div class="tl-item">...</div> block above and edit it -->
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact-section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>Let's build something worth remembering.</h2>
+      <p>Have a project in mind? Flip the card, or reach out directly below.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="card-scene">
+          <div class="biz-card" id="bizCard" tabindex="0" role="button" aria-label="Flip business card">
+            <div class="biz-face biz-front">
+              <div class="biz-mark">ST</div>
+              <div>
+                <div class="biz-text">
+                  <h3>Saira Tariq</h3>
+                  <div class="biz-role">Graphic Designer</div>
+                </div>
+                <img class="biz-photo" src="saira.jpg" alt="Saira Tariq">
+              </div>
+            </div>
+            <div class="biz-face biz-back">
+              <div class="biz-mark">@</div>
+              <div class="biz-back-list">
+                <div>sairatariq920@gmail.com</div>
+                <div>linkedin.com/in/saira-tariq-0a32702b3</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="card-hint" type="button" aria-label="Flip business card">Tap the card to flip →</button>
+      </div>
+      <div class="contact-actions reveal">
+        <div class="contact-row">
+          <div>
+            <span class="label">Email</span>
+            <a class="value" href="mailto:sairatariq920@gmail.com">sairatariq920@gmail.com</a>
+          </div>
+          <button class="copy-btn" data-copy="sairatariq920@gmail.com">Copy</button>
+        </div>
+        <div class="contact-row">
+          <div>
+            <span class="label">LinkedIn</span>
+            <a class="value" href="https://linkedin.com/in/saira-tariq-0a32702b3" target="_blank" rel="noopener">saira-tariq-0a32702b3</a>
+          </div>
+          <button class="copy-btn" data-copy="https://linkedin.com/in/saira-tariq-0a32702b3">Copy</button>
+        </div>
+        <a id="sendMessageBtn" href="mailto:sairatariq920@gmail.com?subject=Project%20Inquiry&body=Hi%20Saira%2C%0A%0AI'd%20like%20to%20talk%20about..." class="btn-primary" style="justify-content:center; margin-top:10px;">Send a Message →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Saira Tariq Graphic Designer. Designed with care.</div>
+</footer>
+
+<div class="image-modal" id="imageModal" aria-hidden="true">
+  <div class="image-modal__backdrop" data-close="true"></div>
+  <div class="image-modal__content" role="dialog" aria-modal="true" aria-label="Project image preview">
+    <button class="image-modal__close" type="button" aria-label="Close preview" data-close="true">×</button>
+    <img id="imageModalImg" src="" alt="Project preview">
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
